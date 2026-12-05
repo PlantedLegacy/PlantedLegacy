@@ -20,7 +20,10 @@
 <p align="Center"><img width="500" alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/a1552b62-a2a3-41e5-a1c2-0c5bc10a3abb" />
 
 
-<p algin="Center"><img width="400" alt="Graph" src="https://github.com/user-attachments/assets/3a48a417-1a4f-4431-ae0f-2b96c89ea241" />
+<p algin="Center"><img width="700"  alt="Untitled37_20261206030431" src="https://github.com/user-attachments/assets/f0fa85d3-ef96-4738-b03b-7439ca22e382" />
+
+<p align="Center"><img width="500" alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/a1552b62-a2a3-41e5-a1c2-0c5bc10a3abb" />
+
 
 
 
