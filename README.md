@@ -5,8 +5,7 @@
 
 <p align="Center"><img width="700"  alt="Untitled37_20261205235100" src="https://github.com/user-attachments/assets/d5b01a48-0316-4d2e-949c-013e33d5c3d0" />
 
-
-
+<p align="Center"><img width="400" alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/a1552b62-a2a3-41e5-a1c2-0c5bc10a3abb" />
 
 <p align="center">$${\color{#FFD299}\textbf{Spring}}{\color{#FFD299}\textbf{ }}{\color{#FFD299}\textbf{or}}{\color{#FFD299}\textbf{ }}{\color{#FFD299}\textbf{Ellias}}$$ <img width="20"  alt="tumblr" src="https://github.com/user-attachments/assets/94bcbb0a-6a17-4ebf-bc99-7f482ab2725c" />
 
@@ -17,6 +16,9 @@
 <br>
 
 <p align="center">$${\color{#FFD299}\textbf{He}}{\color{#FFD299}\textbf{ }}{\color{#FFD299}\textbf{they}}{\color{#FFD299}\textbf{ }}{\color{#FFD299}\textbf{Them}}$$
+
+<p align="Center"><img width="400" alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/a1552b62-a2a3-41e5-a1c2-0c5bc10a3abb" />
+
 
 
 
