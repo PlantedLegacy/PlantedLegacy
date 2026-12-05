@@ -27,7 +27,8 @@
 <p align="Center"><img width="500" alt="tumblr_73e7d51c38b7096abc8bf5723354d573_348ae811_400" src="https://github.com/user-attachments/assets/a1552b62-a2a3-41e5-a1c2-0c5bc10a3abb" />
 
 <div  align="Center">
-       <a href="https://dreamlyunstable.atabook.org/"><img src="https://github.com/user-attachments/assets/6be41d6d-a4b7-4080-9f8c-f38527719767" />
+       <a href="https://dreamlyunstable.atabook.org/"><img width="400" src="https://github.com/user-attachments/assets/6be41d6d-a4b7-4080-9f8c-f38527719767"></a> <a href="https://en.pronouns.page/@PlantedLegacy"><img width="500"src="https://github.com/user-attachments/assets/b484666d-fa83-4503-ae90-81d10e0d7360"></a>
+
 
 
 
