@@ -1,8 +1,10 @@
-<p align="Center"><img width="700" alt="Lace" src="https://github.com/user-attachments/assets/52642294-0c75-4d88-8071-066b97142ec2" />
+<p align="Center"><img width="700" alt="Lace" src="https://github.com/user-attachments/assets/c8f70bae-4a00-479f-9ddb-f3fba4f0d50f" />
+
 
 <p align="Center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&size=29&pause=1000&color=FFD299&center=true&width=435&lines=Yes%2C+I+do+miss+you...++++%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88" alt="Typing SVG" /></a>
 
-<p align="Center"><img width="600"  alt="Untitled37_20261205235100" src="https://github.com/user-attachments/assets/951ce96a-ed21-42b4-826b-fc067ab50cd0" /> 
+<p align="Center"><img width="700"  alt="Untitled37_20261205235100" src="https://github.com/user-attachments/assets/d5b01a48-0316-4d2e-949c-013e33d5c3d0" />
+
 
 
 
